@@ -1,5 +1,5 @@
 # enginering-portfolio
-My journey in programming, electrinicsvand engineering 
+My journey in programming, electrinics and engineering 
 # Engineering Portfolio
 
 My journey from beginner to engineer.
