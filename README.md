@@ -8,7 +8,7 @@ My journey from beginner to engineer.
 - Python Programming
 - Electronics
 - Arduino & ESP32
-- 3D Modeling (FreeCAD or Fusion360...)
+- 3D Modeling (Fusion360)
 - Robotics
 
 ## Projects
